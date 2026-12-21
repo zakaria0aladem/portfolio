@@ -4,7 +4,7 @@ collection: portfolio
 order: 5
 excerpt: "Real-time YOLOv8 + MQTT inspection on the InJo 4.0 line: detects assembly defects and sends accept/reject commands automatically."
 header:
-  teaser: Defect-Detection.png
+  teaser: thumbs/defect-detection.jpg
 redirect_from:
   - "/portfolio/industrial-DefectDetector/"
 ---

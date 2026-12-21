@@ -4,7 +4,7 @@ collection: portfolio
 order: 7
 excerpt: "ESP32 line follower with a 10-sensor array and PID steering, built for the Line Follower 2025 competition (~50 teams)."
 header:
-  teaser: lineFollower.jpg
+  teaser: thumbs/line-follower.jpg
 ---
 
 <img src="{{ site.baseurl }}/images/lineFollower.jpg" width="300" alt="Line follower robot">

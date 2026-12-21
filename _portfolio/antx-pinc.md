@@ -4,10 +4,10 @@ collection: portfolio
 order: 1
 excerpt: "Identifying a quadrotor test rig from real flights: classical, simulation-fit, plain neural network and PINC models, scored on flights they never saw."
 header:
-  teaser: antx-rig.jpg
+  teaser: thumbs/antx-pinc.jpg
 ---
 
-<img src="{{ site.baseurl }}/images/antx-rig.jpg" width="500" alt="ANT-X 2-DOF drone rig">
+<img src="{{ site.baseurl }}/images/antx-photo.jpg" width="400" alt="The ANT-X 2-DOF drone on its rails">
 
 *Physics-Informed ML • System Identification • Quadrotors • PyTorch • Control*
 

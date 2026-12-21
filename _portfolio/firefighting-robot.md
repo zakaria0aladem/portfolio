@@ -4,7 +4,7 @@ collection: portfolio
 order: 10
 excerpt: "IEEE competition robot with a servo-actuated arm, differential drive and a vacuum gripper for picking up target objects."
 header:
-  teaser: ffrobot.jpg
+  teaser: thumbs/firefighting-robot.jpg
 redirect_from:
   - "/portfolio/ffRobot/"
 ---

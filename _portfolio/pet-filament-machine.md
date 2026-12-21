@@ -4,7 +4,7 @@ collection: portfolio
 order: 6
 excerpt: "A machine that recycles plastic bottles into 1.75 mm filament, with PID temperature control to stop PET from crystallizing."
 header:
-  teaser: PET2.png
+  teaser: thumbs/pet-machine.jpg
 redirect_from:
   - "/portfolio/PET-Machine/"
 ---

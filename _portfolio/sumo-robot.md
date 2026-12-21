@@ -4,7 +4,7 @@ collection: portfolio
 order: 11
 excerpt: "Autonomous sumo combat robot with sensor-based opponent detection, refined over three competitions."
 header:
-  teaser: sumorobot.jpg
+  teaser: thumbs/sumo-robot.jpg
 redirect_from:
   - "/portfolio/Sumo/"
 ---

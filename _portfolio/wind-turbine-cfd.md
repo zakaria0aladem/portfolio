@@ -4,7 +4,7 @@ collection: portfolio
 order: 9
 excerpt: "Wind turbine assembly designed in SolidWorks and evaluated with SolidWorks Flow Simulation for aerodynamic performance and torque."
 header:
-  teaser: windCFD.jpg
+  teaser: thumbs/wind-turbine.jpg
 redirect_from:
   - "/portfolio/TurbineCFD/"
 ---

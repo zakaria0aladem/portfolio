@@ -4,10 +4,10 @@ collection: portfolio
 order: 2
 excerpt: "Pitch/yaw quadrotor rig with 500 Hz control on an STM32F407, a Raspberry Pi 5 MQTT gateway with camera tracking, live dashboards, and a PC simulator that runs the real firmware."
 header:
-  teaser: drone-testbed-rig.jpg
+  teaser: thumbs/drone-testbed.jpg
 ---
 
-<img src="{{ site.baseurl }}/images/drone-testbed-rig.jpg" alt="2-DOF drone testbed during the demo">
+<img src="{{ site.baseurl }}/images/drone-testbed-photo.jpg" width="400" alt="The 2-DOF drone testbed">
 
 *Embedded Systems • Control • IoT • ROS 2 • Simulation*
 

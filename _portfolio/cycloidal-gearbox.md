@@ -4,7 +4,7 @@ collection: portfolio
 order: 8
 excerpt: "A double-disc cycloidal drive designed from scratch in SolidWorks, with a parametric epitrochoid profile for high reduction and low backlash."
 header:
-  teaser: cycloidal-gearbox.png
+  teaser: thumbs/cycloidal-gearbox.jpg
 ---
 
 <img src="{{ site.baseurl }}/images/cycloidal-gearbox.png" width="300" alt="Cycloidal gearbox">

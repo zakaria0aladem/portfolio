@@ -4,7 +4,7 @@ collection: portfolio
 order: 3
 excerpt: "OptiTrack pose fed into Nav2 as the map→odom transform, replacing AMCL for drift-free navigation on the AgileX LIMO Pro, plus closed-loop control from MATLAB/Simulink."
 header:
-  teaser: limo-slam-nav.jpg
+  teaser: thumbs/limo.jpg
 ---
 
 <a href="https://github.com/zakaria0aladem/limo/blob/main/docs/media/slam_nav_test1.mp4"><img src="{{ site.baseurl }}/images/limo-slam-nav.jpg" alt="SLAM and Nav2 test run on the LIMO Pro"></a>

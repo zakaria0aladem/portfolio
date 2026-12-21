@@ -4,7 +4,7 @@ collection: portfolio
 order: 4
 excerpt: "End-to-end design and testing of a 5-DOF underwater ROV with Pixhawk + Raspberry Pi and real-time YOLOv8 lionfish detection."
 header:
-  teaser: rov.jpg
+  teaser: thumbs/underwater-rov.jpg
 redirect_from:
   - "/portfolio/1-Under water-drone/"
 ---
