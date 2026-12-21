@@ -7,39 +7,36 @@ redirect_from:
   - /about.html
 ---
 
-I’m a Robotics & Mechatronics Engineer focusing on robotics, Physical AI, and practical machine intelligence. 
-
+I’m a Robotics & Mechatronics Engineer focusing on robotics, Physical AI, and practical machine intelligence.
 
 I’m passionate about robotics, system integration, industrial automation, and real-world AI, especially where hardware, sensing, and autonomy intersect.
 
 I enjoy guiding others into the world of engineering, robotics, and technical leadership through workshops, mentoring, and community projects.
 
-# What I Do
+## What I Do
 
-I am currently doing a masters in mechatronics engineering in the American University in Sharjah with a focus on Robotics, Control and Physics Informed AI.
+I am currently doing a master’s in mechatronics engineering at the American University of Sharjah, with a focus on Robotics, Control and Physics-Informed AI.
 
-# Hands-On Projects & Engineering Work
+## Hands-On Projects & Engineering Work
 
 I love turning ideas into working machines. Some highlights include:
 
-Multi-thruster ROV control stacks (Pixhawk + ArduSub + Raspberry Pi)
+- [Physics-informed neural models (PINC) of a quadrotor test rig]({{ site.baseurl }}/portfolio/antx-pinc/), identified from real flight data
+- [A 2-DOF drone testbed]({{ site.baseurl }}/portfolio/drone-testbed/) with 500 Hz STM32 control, an MQTT/Node-RED dashboard and a firmware-in-the-loop simulator
+- [Motion-capture localization for Nav2]({{ site.baseurl }}/portfolio/limo-optitrack-nav2/) on the AgileX LIMO Pro, with closed-loop control from Simulink
+- [Multi-thruster ROV control stacks]({{ site.baseurl }}/portfolio/underwater-rov/) (Pixhawk + ArduSub + Raspberry Pi)
+- [Real-time production inspection pipelines]({{ site.baseurl }}/portfolio/defect-detection/) using YOLOv8 integrated with SCADA/MQTT
+- Modular electromechanical systems designed for easy repair and extension
 
-Real-time production inspection pipelines using YOLOv8 integrated with SCADA/MQTT
+I focus on system reliability, integration, and performance in real-world conditions, not just theory. See all projects on the [Portfolio]({{ site.baseurl }}/portfolio/) page.
 
-Modular electromechanical systems designed for easy repair and extension
+## Community Volunteering & Mentorship
 
-Object detection and vision-based AI systems for industrial and research applications
-
-I focus on system reliability, integration, and performance in real-world conditions—not just theory.
-
-# Community Volunteering & Mentorship
-
-I’ve taught, mentored, and supported numerous robotics and engineering projects through university clubs like IEEE RAS, Spectrum Team.
-I deliver hands-on sessions covering robotics, embedded systems, CAD, control, and AI fundamentals.
-
+I’ve taught, mentored, and supported numerous robotics and engineering projects through university clubs like IEEE RAS and Spectrum Team. I deliver hands-on sessions covering robotics, embedded systems, CAD, control, and AI fundamentals.
 
 My goal is to contribute to the next generation of Arab engineers, helping them innovate and build strong, practical skills in robotics and technology.
-# Where I’m Going
+
+## Where I’m Going
 
 My goal is to specialize further in robotics, especially in autonomy and marine systems, and eventually build research and development initiatives that push technology forward in the region. I want to work on robots that make a measurable impact, whether underwater, in industry, or in complex unstructured environments.
 
