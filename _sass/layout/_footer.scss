@@ -94,3 +94,52 @@
     }
   }
 }
+
+/* Custom footer */
+.site-footer {
+  padding: 1.5em 0 0.5em;
+  text-align: center;
+  font-family: $global-font-family;
+}
+
+.site-footer__name {
+  font-size: $type-size-5;
+  font-weight: bold;
+  color: var(--global-text-color);
+}
+
+.site-footer__tagline {
+  margin-top: 0.15em;
+  font-size: $type-size-6;
+  color: var(--global-text-color-light);
+}
+
+.site-footer__links {
+  margin: 1em 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: inline-block;
+    margin: 0 0.75em;
+    font-size: $type-size-6;
+  }
+
+  a {
+    color: var(--global-text-color-light);
+
+    &:hover {
+      color: var(--global-link-color);
+      text-decoration: none;
+    }
+  }
+
+  i {
+    margin-right: 0.25em;
+  }
+}
+
+.site-footer__copyright {
+  font-size: $type-size-7;
+  color: var(--global-text-color-light);
+}
