@@ -111,7 +111,7 @@
 .site-footer__tagline {
   margin-top: 0.15em;
   font-size: $type-size-6;
-  color: var(--global-text-color-light);
+  color: var(--global-base-color);
 }
 
 .site-footer__links {
@@ -126,7 +126,7 @@
   }
 
   a {
-    color: var(--global-text-color-light);
+    color: var(--global-text-color);
 
     &:hover {
       color: var(--global-link-color);
@@ -136,10 +136,11 @@
 
   i {
     margin-right: 0.25em;
+    color: inherit !important;
   }
 }
 
 .site-footer__copyright {
   font-size: $type-size-7;
-  color: var(--global-text-color-light);
+  color: var(--global-base-color);
 }
